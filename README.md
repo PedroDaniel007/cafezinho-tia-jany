@@ -53,8 +53,8 @@ Foram utilizados recursos do Bootstrap para construção da navbar responsiva, c
 
 ## Links
 
-* Link do repositório:
-* Link do site publicado:
+* Link do repositório: https://github.com/PedroDaniel007/cafezinho-tia-jany.git
+* Link do site publicado: https://pedrodaniel007.github.io/cafezinho-tia-jany/
 
 ## Contribuição dos integrantes
 
